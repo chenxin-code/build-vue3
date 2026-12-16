@@ -82,6 +82,10 @@ const router = createRouter({
                     path: 'cf-samsara',
                     component: () => import('./page/demo/cf-samsara.vue'),
                 },
+                {
+                    path: 'main-square',
+                    component: () => import('./page/demo/main-square.vue'),
+                },
             ],
         },
         {

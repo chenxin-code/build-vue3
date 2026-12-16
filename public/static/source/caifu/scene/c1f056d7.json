@@ -1,0 +1,70 @@
+{
+	"metadata": {
+		"version": 4.5,
+		"type": "Object",
+		"generator": "Object3D.toJSON"
+	},
+	"object": {
+		"uuid": "E2C1282B-947A-4A69-8772-1741AA4ABC7D",
+		"type": "Group",
+		"name": "light",
+		"layers": 1,
+		"matrix": [1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1],
+		"children": [
+			{
+				"uuid": "133B1A91-3FAC-457B-92D9-5343853934FB",
+				"type": "AmbientLight",
+				"name": "AmbientLight",
+				"layers": 1,
+				"matrix": [1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1],
+				"color": 11053224,
+				"intensity": 1.4
+			},
+			{
+				"uuid": "01E64EB9-B18D-469B-A8A0-55163C255513",
+				"type": "DirectionalLight",
+				"name": "DirectionalLight",
+				"layers": 1,
+				"matrix": [1,0,0,0,0,1,0,0,0,0,1,0,0,10,7.5,1],
+				"color": 11579568,
+				"intensity": 1.4,
+				"shadow": {
+					"camera": {
+						"uuid": "747D234D-20F1-46CB-A1E3-3657CB5B1B7A",
+						"type": "OrthographicCamera",
+						"layers": 1,
+						"zoom": 1,
+						"left": -5,
+						"right": 5,
+						"top": 5,
+						"bottom": -5,
+						"near": 0.5,
+						"far": 500
+					}
+				}
+			},
+			{
+				"uuid": "605FE767-F6EB-40CA-8135-2E6CBD7BE279",
+				"type": "DirectionalLight",
+				"name": "DirectionalLight",
+				"layers": 1,
+				"matrix": [1,0,0,0,0,1,0,0,0,0,1,0,0,10,-7.5,1],
+				"color": 11579568,
+				"intensity": 1.4,
+				"shadow": {
+					"camera": {
+						"uuid": "2D31EB31-45B8-4A31-BD0B-3CBE5A258C22",
+						"type": "OrthographicCamera",
+						"layers": 1,
+						"zoom": 1,
+						"left": -5,
+						"right": 5,
+						"top": 5,
+						"bottom": -5,
+						"near": 0.5,
+						"far": 500
+					}
+				}
+			}]
+	}
+}

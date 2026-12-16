@@ -1,0 +1,116 @@
+{
+	"metadata": {
+		"version": 4.5,
+		"type": "Object",
+		"generator": "Object3D.toJSON"
+	},
+	"geometries": [
+		{
+			"uuid": "7B5EF7B4-73AC-476F-A68F-43289717898C",
+			"type": "BoxGeometry",
+			"width": 1,
+			"height": 1,
+			"depth": 1,
+			"widthSegments": 1,
+			"heightSegments": 1,
+			"depthSegments": 1
+		}],
+	"materials": [
+		{
+			"uuid": "C7B2200A-D97A-4055-BE98-C740FC06B76B",
+			"type": "SpriteMaterial",
+			"color": 16777215,
+			"sizeAttenuation": true,
+			"transparent": true,
+			"depthFunc": 3,
+			"depthTest": true,
+			"depthWrite": true,
+			"colorWrite": true,
+			"stencilWrite": false,
+			"stencilWriteMask": 255,
+			"stencilFunc": 519,
+			"stencilRef": 0,
+			"stencilFuncMask": 255,
+			"stencilFail": 7680,
+			"stencilZFail": 7680,
+			"stencilZPass": 7680
+		},
+		{
+			"uuid": "E59B9E4B-87D7-4A0E-A023-21F549B9AB5F",
+			"type": "SpriteMaterial",
+			"color": 16777215,
+			"sizeAttenuation": true,
+			"transparent": true,
+			"depthFunc": 3,
+			"depthTest": true,
+			"depthWrite": true,
+			"colorWrite": true,
+			"stencilWrite": false,
+			"stencilWriteMask": 255,
+			"stencilFunc": 519,
+			"stencilRef": 0,
+			"stencilFuncMask": 255,
+			"stencilFail": 7680,
+			"stencilZFail": 7680,
+			"stencilZPass": 7680
+		},
+		{
+			"uuid": "C92282C1-D952-4121-904F-0D6889D10B8D",
+			"type": "MeshStandardMaterial",
+			"color": 16777215,
+			"roughness": 1,
+			"metalness": 0,
+			"emissive": 0,
+			"envMapIntensity": 1,
+			"refractionRatio": 0.98,
+			"depthFunc": 3,
+			"depthTest": true,
+			"depthWrite": true,
+			"colorWrite": true,
+			"stencilWrite": false,
+			"stencilWriteMask": 255,
+			"stencilFunc": 519,
+			"stencilRef": 0,
+			"stencilFuncMask": 255,
+			"stencilFail": 7680,
+			"stencilZFail": 7680,
+			"stencilZPass": 7680
+		}],
+	"object": {
+		"uuid": "1D7A0122-3DC7-4DBB-84C8-9B9B86F745E3",
+		"type": "Group",
+		"name": "player",
+		"layers": 1,
+		"matrix": [-1,0,0,0,0,1,0,0,0,0,-1,0,-3.519367,2.995545,62.326383,1],
+		"children": [
+			{
+				"uuid": "69F072DA-B143-4F94-910A-26462C6BF344",
+				"type": "Sprite",
+				"name": "name",
+				"renderOrder": 5,
+				"layers": 1,
+				"matrix": [1.914387,0,0,0,0,0.373295,0,0,0,0,1.540456,0,0,-0.03941,0,1],
+				"material": "C7B2200A-D97A-4055-BE98-C740FC06B76B"
+			},
+			{
+				"uuid": "279B6539-DAC7-4F8B-BD53-630C8FEF0340",
+				"type": "Sprite",
+				"name": "expression",
+				"visible": false,
+				"renderOrder": 1,
+				"layers": 1,
+				"matrix": [0.693523,0,0,0,0,0.693523,0,0,0,0,0.693523,0,0,0.737214,0,1],
+				"material": "E59B9E4B-87D7-4A0E-A023-21F549B9AB5F"
+			},
+			{
+				"uuid": "D7FF910E-344F-4119-8F34-94509FF18086",
+				"type": "Mesh",
+				"name": "click",
+				"visible": false,
+				"layers": 1,
+				"matrix": [1,0,0,0,0,2.714946,0,0,0,0,1,0,0,-1.638665,0,1],
+				"geometry": "7B5EF7B4-73AC-476F-A68F-43289717898C",
+				"material": "C92282C1-D952-4121-904F-0D6889D10B8D"
+			}]
+	}
+}

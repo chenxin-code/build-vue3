@@ -1,0 +1,217 @@
+{
+    "basePlayer":[
+        {
+            "id": 1,
+            "name": "女生1",
+            "version": 10,
+            "playerPath": "player/basePlayer/player.json",
+            "mainPath": "player/basePlayer/nv1.res"
+        },
+        {
+            "id": 0,
+            "name": "女生2",
+            "version": 10,
+            "playerPath": "player/basePlayer/player.json",
+            "mainPath": "player/basePlayer/nv2.res"
+        },
+        {
+            "id": 2,
+            "name": "女生3",
+            "version": 10,
+            "playerPath": "player/basePlayer/player.json",
+            "mainPath": "player/basePlayer/nv3.res"
+        },
+        {
+            "id": 3,
+            "name": "女生4",
+            "version": 10,
+            "playerPath": "player/basePlayer/player.json",
+            "mainPath": "player/basePlayer/nv4.res"
+        },
+        {
+            "id": 4,
+            "name": "女生5",
+            "version": 10,
+            "playerPath": "player/basePlayer/player.json",
+            "mainPath": "player/basePlayer/nv5.res"
+        },
+        {
+            "id": 6,
+            "name": "男生1",
+            "version": 10,
+            "playerPath": "player/basePlayer/player.json",
+            "mainPath": "player/basePlayer/nan1.res"
+        },
+        {
+            "id": 5,
+            "name": "男生2",
+            "version": 10,
+            "playerPath": "player/basePlayer/player.json",
+            "mainPath": "player/basePlayer/nan2.res"
+        },
+        {
+            "id": 7,
+            "name": "男生2",
+            "version": 10,
+            "playerPath": "player/basePlayer/player.json",
+            "mainPath": "player/basePlayer/nan3.res"
+        },
+        {
+            "id": 8,
+            "name": "男生2",
+            "version": 10,
+            "playerPath": "player/basePlayer/player.json",
+            "mainPath": "player/basePlayer/nan4.res"
+        },
+        {
+            "id": 9,
+            "name": "男生2",
+            "version": 10,
+            "playerPath": "player/basePlayer/player.json",
+            "mainPath": "player/basePlayer/nan5.res"
+        }
+    ],
+    "dressPlayer":[
+        {
+            "id": 0,
+            "name": "基础角色",
+            "version": 10,
+            "playerPath": "player/dressPlayer/public/player.json",
+            "mainPath": "player/dressPlayer/public/bone.json",
+            "clothes": [
+                {
+                    "id": "body",
+                    "gender":0,
+                    "type": 0,
+                    "path":"player/dressPlayer/man/body.json"
+                },
+                {
+                    "id": "cloth5",
+                    "gender":1,
+                    "type": 1,
+                    "path":"player/dressPlayer/man/cloth5.json",
+                    "place":"body"
+                },
+                {
+                    "id": "pant5",
+                    "gender":1,
+                    "type": 2,
+                    "path":"player/dressPlayer/man/pant5.json",
+                    "place":"leg"
+                },
+                {
+                    "id": "pant4",
+                    "gender":1,
+                    "type": 2,
+                    "path":"player/dressPlayer/man/pant4.json",
+                    "place":"leg"
+                },
+                {
+                    "id": "shoe4",
+                    "gender":1,
+                    "type": 3,
+                    "path":"player/dressPlayer/man/shoe4.json",
+                    "place":"foot"
+                },
+                {
+                    "id": "cloth4",
+                    "gender":1,
+                    "type": 1,
+                    "path":"player/dressPlayer/man/cloth4.json",
+                    "place":"body"
+                },
+                {
+                    "id": "shoe5",
+                    "gender":1,
+                    "type": 3,
+                    "path":"player/dressPlayer/man/shoe5.json",
+                    "place":"foot"
+                },
+                {
+                    "id": "shoe2",
+                    "gender":1,
+                    "type": 3,
+                    "path":"player/dressPlayer/man/shoe2.json",
+                    "place":"foot"
+                },
+                {
+                    "id": "shoe1",
+                    "gender":1,
+                    "type": 3,
+                    "path":"player/dressPlayer/man/shoe1.json",
+                    "place":"foot"
+                },
+                {
+                    "id": "shoe3",
+                    "gender":1,
+                    "type": 3,
+                    "path":"player/dressPlayer/man/shoe3.json",
+                    "place":"foot"
+                },
+                {
+                    "id": "cloth1",
+                    "gender":1,
+                    "type": 1,
+                    "path":"player/dressPlayer/man/cloth1.json",
+                    "place":"body"
+                },
+                {
+                    "id": "cloth2",
+                    "gender":1,
+                    "type": 1,
+                    "path":"player/dressPlayer/man/cloth2.json",
+                    "place":"body"
+                },
+                {
+                    "id": "cloth3",
+                    "gender":1,
+                    "type": 1,
+                    "path":"player/dressPlayer/man/cloth3.json",
+                    "place":"body"
+                },
+                {
+                    "id": "pant1",
+                    "gender":1,
+                    "type": 2,
+                    "path":"player/dressPlayer/man/pant1.json",
+                    "place":"leg"
+                },
+                {
+                    "id": "pant2",
+                    "gender":1,
+                    "type": 2,
+                    "path":"player/dressPlayer/man/pant2.json",
+                    "place":"leg"
+                },
+                {
+                    "id": "pant3",
+                    "gender":1,
+                    "type": 2,
+                    "path":"player/dressPlayer/man/pant3.json",
+                    "place":"leg"
+                },
+                {
+                    "id": "hair1",
+                    "gender":1,
+                    "type": 4,
+                    "path":"player/dressPlayer/man/hair1.json",
+                    "place":"top"
+                },
+                {
+                    "id": "hair2",
+                    "gender":1,
+                    "type": 4,
+                    "path":"player/dressPlayer/man/hair2.json",
+                    "place":"top"
+                },
+                {
+                    "id": "hair3",
+                    "gender":1,
+                    "type": 4,
+                    "path":"player/dressPlayer/man/hair3.json",
+                    "place":"top"
+                }
+            ]
+        }
+    ]
+}
