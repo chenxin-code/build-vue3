@@ -155,8 +155,7 @@ function isSceneReady() {
     custom.starflash &&
     custom.grassflash &&
     custom.lineFlash &&
-    custom.butterfly &&
-    custom.logoflash
+    custom.butterfly
   );
 }
 

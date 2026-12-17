@@ -666,7 +666,7 @@ class CustomRun_caifu{
                 scope.butterfly.update(event);
                 scope.effect.update(event);
                 scope.lineFlash.update(event);
-                scope.logoflash.update(event);
+                if(scope.logoflash) scope.logoflash.update(event);
                 if(!isdev){
                     updateHide(event);
                     updatePlayer(event);
@@ -1144,7 +1144,8 @@ class CustomRun_caifu{
         }
 
         function initLogoFlash(){
-            scope.logoflash = new LogoFlash(getChild(xiaoguo,"logo").children[0]);
+            const logo = getChild(xiaoguo,"logo");
+            if(logo && logo.children[0]) scope.logoflash = new LogoFlash(logo.children[0]);
         }
 
         function initCount(){
