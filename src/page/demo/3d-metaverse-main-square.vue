@@ -18,9 +18,10 @@
 
     <template v-if="ready">
       <div class="hint">点击地面移动 · 拖动旋转视角 · 滚轮缩放 · 点击广告牌或数字人互动</div>
-      <button type="button" class="music-btn" :class="{ off: !musicOn }" @click="toggleMusic">
-        背景音乐 {{ musicOn ? '开' : '关' }}
-      </button>
+      <div class="button_list">
+        <img :src="audioOffIcon" v-show="!musicOn" @click="toggleMusic" />
+        <img :src="audioOnIcon" v-show="musicOn" @click="toggleMusic" />
+      </div>
     </template>
   </div>
 </template>
@@ -39,6 +40,8 @@ const ENGINE_CLASSES = [
 
 const resolveUrl = (path) => new URL(path, document.baseURI).href;
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const audioOffIcon = resolveUrl('static/images/home/icon-audio-off-btn.png');
+const audioOnIcon = resolveUrl('static/images/home/icon-audio-on-btn.png');
 
 function getEngine() {
   if (!window[ENGINE_KEY]) {
@@ -47,7 +50,7 @@ function getEngine() {
       error: '',
       player: null,
       promise: null,
-      music: { audio: null, active: false, muted: false, wanted: false },
+      music: { audio: null, playing: false },
     };
   }
   return window[ENGINE_KEY];
@@ -57,19 +60,24 @@ function getMusicAudio(engine) {
   if (!engine.music.audio) {
     const audio = new Audio(resolveUrl('static/music/backgroundMusic.mp3'));
     audio.loop = true;
+    audio.volume = 1;
     engine.music.audio = audio;
   }
   return engine.music.audio;
 }
 
-function tryPlayMusic(engine) {
-  if (!engine.music.active || engine.music.muted || !engine.music.wanted) return;
+function setMusicPlaying(engine, status) {
+  engine.music.playing = status;
   const audio = getMusicAudio(engine);
-  try {
-    const task = audio.play();
-    if (task && task.catch) task.catch(() => {});
-  } catch (err) {
-    // 浏览器自动播放限制：用户第一次点击后 mediaClick 会再次触发播放
+  if (status) {
+    try {
+      const task = audio.play();
+      if (task && task.catch) task.catch(() => {});
+    } catch (err) {
+      // 浏览器自动播放限制：用户点击音乐开关后即可正常播放
+    }
+  } else {
+    audio.pause();
   }
 }
 
@@ -78,17 +86,6 @@ function applyShims() {
   window.$encryptGcm = (word) => word;
   window.$main_controller = { LoadProgress: 0 };
   window.$alertMessage = (msg) => ElMessage.warning(msg || '当前访问人数过多，请稍后再试！');
-
-  window.$setBackgroundMusic = (on) => {
-    const engine = window[ENGINE_KEY];
-    if (!engine) return;
-    if (on) {
-      engine.music.wanted = true;
-      tryPlayMusic(engine);
-    } else if (engine.music.audio) {
-      engine.music.audio.pause();
-    }
-  };
 
   // 原项目点击广告牌/数字人后弹出的业务弹窗不在本 Demo 范围内，给一条轻提示说明入口已触发
   const tip = (text) => ElMessage.info(text);
@@ -215,7 +212,7 @@ const engine = getEngine();
 const ready = ref(engine.state === 'ready');
 const progress = ref(engine.state === 'ready' ? 100 : 0);
 const errorMsg = ref('');
-const musicOn = ref(!engine.music.muted);
+const musicOn = ref(engine.music.playing);
 
 let disposed = false;
 let progressTimer = null;
@@ -266,14 +263,21 @@ function stopProgressPolling() {
 }
 
 function toggleMusic() {
-  engine.music.muted = !engine.music.muted;
-  musicOn.value = !engine.music.muted;
-  if (engine.music.muted) {
-    if (engine.music.audio) engine.music.audio.pause();
-  } else {
-    engine.music.wanted = true;
-    tryPlayMusic(engine);
-  }
+  setMusicPlaying(engine, !engine.music.playing);
+  musicOn.value = engine.music.playing;
+}
+
+// 原项目 setOpenMusic：进入空间后监听首次 touchstart 自动开启背景音乐
+function openMusicOnTouch(event) {
+  if (event.target && event.target.closest && event.target.closest('.button_list')) return;
+  document.body.removeEventListener('touchstart', openMusicOnTouch);
+  setMusicPlaying(engine, true);
+  musicOn.value = true;
+}
+
+function enterMusicStage() {
+  document.body.addEventListener('touchstart', openMusicOnTouch);
+  if (engine.music.playing) setMusicPlaying(engine, true);
 }
 
 function showBootError() {
@@ -281,13 +285,11 @@ function showBootError() {
 }
 
 onMounted(async () => {
-  engine.music.active = true;
-  musicOn.value = !engine.music.muted;
+  musicOn.value = engine.music.playing;
 
   if (engine.state === 'ready') {
     attachStage();
-    engine.music.wanted = true;
-    tryPlayMusic(engine);
+    enterMusicStage();
     return;
   }
   if (engine.state === 'error') {
@@ -312,8 +314,7 @@ onMounted(async () => {
   }
   attachStage();
   ready.value = true;
-  engine.music.wanted = true;
-  tryPlayMusic(engine);
+  enterMusicStage();
 });
 
 onBeforeUnmount(() => {
@@ -323,7 +324,7 @@ onBeforeUnmount(() => {
     resizeObserver.disconnect();
     resizeObserver = null;
   }
-  engine.music.active = false;
+  document.body.removeEventListener('touchstart', openMusicOnTouch);
   if (engine.music.audio) engine.music.audio.pause();
   if (window.m_run) window.m_run.setRender(false);
   if (engine.player && engine.player.dom.parentNode) {
@@ -420,32 +421,19 @@ onBeforeUnmount(() => {
   pointer-events: none;
 }
 
-.music-btn {
+.button_list {
   position: absolute;
-  top: 16px;
-  right: 16px;
+  top: 18.5%;
+  right: 3.7%;
   z-index: 1;
-  padding: 6px 12px;
-  font-family: inherit;
-  font-size: 12px;
-  line-height: 1.5;
-  color: rgba(235, 243, 255, 0.92);
-  background: rgba(4, 12, 32, 0.55);
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  border-radius: 999px;
-  cursor: pointer;
-  appearance: none;
-  outline: none;
-  backdrop-filter: blur(6px);
-  transition: background 0.2s, border-color 0.2s, color 0.2s;
+  width: 8%;
 
-  &:hover {
-    background: rgba(30, 70, 150, 0.65);
-    border-color: rgba(111, 211, 255, 0.6);
-  }
-
-  &.off {
-    color: rgba(235, 243, 255, 0.55);
+  > img {
+    display: block;
+    width: 100%;
+    object-fit: contain;
+    margin-bottom: 8px;
+    cursor: pointer;
   }
 }
 </style>
