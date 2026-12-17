@@ -1,19 +1,19 @@
 const scriptVersion = 162;//脚本版本
-importScript("static/project/src/utils/jsPool.js?v="+scriptVersion);
-importScript("static/project/src/utils/mapAnimation.js?v="+scriptVersion);
-importScript("static/project/src/utils/scene.manager.js?v="+scriptVersion);
-importScript("static/project/src/main/player/player.js?v="+scriptVersion);
-importScript("static/project/src/main/player/netPlayer.js?v="+scriptVersion);
-importScript("static/project/src/main/tools/jsRay.js?v="+scriptVersion);
-importScript("static/project/src/main/netManager.js?v="+scriptVersion);
-importScript("static/project/src/main/tools/rayNavigation.js?v="+scriptVersion);
-importScript("static/project/src/main/player/playerSelect.js?v="+scriptVersion);
-// importScript("static/project/src/trtc/rtcManager.js?v="+scriptVersion);
-importScript("static/project/src/main/tools/jsElement.js?v="+scriptVersion);
-importScript("static/project/plugins/utils/crypto-js.js?v="+scriptVersion);
-importScript("static/project/src/utils/boxPoint.js?v="+scriptVersion);
-// importScript("static/project/src/utils/cookies.js?v="+scriptVersion);
-importScript("static/source/caifu/scripts/baseSpace.js?v="+scriptVersion);
+importScript("project/src/utils/jsPool.js?v="+scriptVersion);
+importScript("project/src/utils/mapAnimation.js?v="+scriptVersion);
+importScript("project/src/utils/scene.manager.js?v="+scriptVersion);
+importScript("project/src/main/player/player.js?v="+scriptVersion);
+importScript("project/src/main/player/netPlayer.js?v="+scriptVersion);
+importScript("project/src/main/tools/jsRay.js?v="+scriptVersion);
+importScript("project/src/main/netManager.js?v="+scriptVersion);
+importScript("project/src/main/tools/rayNavigation.js?v="+scriptVersion);
+importScript("project/src/main/player/playerSelect.js?v="+scriptVersion);
+// importScript("project/src/trtc/rtcManager.js?v="+scriptVersion);
+importScript("project/src/main/tools/jsElement.js?v="+scriptVersion);
+importScript("project/plugins/utils/crypto-js.js?v="+scriptVersion);
+importScript("project/src/utils/boxPoint.js?v="+scriptVersion);
+// importScript("project/src/utils/cookies.js?v="+scriptVersion);
+importScript("source/caifu/scripts/baseSpace.js?v="+scriptVersion);
 
 class Run{
     constructor(){
@@ -93,7 +93,7 @@ class Run{
         };//编辑匹配的地址
         this.getProjectUrl = function(id){
             const temp = uselocal?"":editorMap[id]
-            return temp + "static/source/" + id;
+            return temp + "source/" + id;
         }
 
         this.getPreviewPath = function(id){
@@ -705,7 +705,7 @@ class Run{
                 scene.add(scope.currentPlayerParent);
             }
             console.log("初始化流程（jsRun.js）：13、读取project.json");
-            // scope.projectPath = "static/source/"+id;
+            // scope.projectPath = "source/"+id;
             scope.projectPath = scope.getProjectUrl(id);
             scope.getProjectData((text1)=>{
             // loader.load(scope.projectPath+"/project.json"+getRailurl(),(text1)=>{

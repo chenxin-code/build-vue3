@@ -17,7 +17,7 @@ class Editor{
 
         // function debug(){
         //     var script = document.createElement('script');
-        //     script.src="static/project/plugins/utils/eruda.js";
+        //     script.src="project/plugins/utils/eruda.js";
         //     document.body.appendChild(script);
         //     script.onload = function () { 
         //         eruda.init()

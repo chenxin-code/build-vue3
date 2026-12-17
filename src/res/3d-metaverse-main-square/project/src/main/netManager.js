@@ -1,5 +1,5 @@
 //多人网络连接控制器
-importScript("static/project/src/main/tools/jsConnect.js?v="+scriptVersion);
+importScript("project/src/main/tools/jsConnect.js?v="+scriptVersion);
 
 class NetManager{
     constructor(){

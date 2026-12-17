@@ -164,7 +164,7 @@ class CustomRun_person{
             sirList.push(m_run.projectPath+"/scripts/sceneEffect.js?v="+version);
             sirList.push(m_run.projectPath+"/scripts/Reflector.js?v="+version);
             sirList.push(m_run.projectPath+"/scripts/person.js?v="+version);
-            sirList.push("static/project/src/utils/boxPoint.js?v="+version);
+            sirList.push("project/src/utils/boxPoint.js?v="+version);
             loopScrit(callback);
         }
 

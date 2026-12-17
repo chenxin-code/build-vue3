@@ -40,8 +40,8 @@ const ENGINE_CLASSES = [
 
 const resolveUrl = (path) => new URL(path, document.baseURI).href;
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-const audioOffIcon = resolveUrl('static/images/home/icon-audio-off-btn.png');
-const audioOnIcon = resolveUrl('static/images/home/icon-audio-on-btn.png');
+const audioOffIcon = resolveUrl('images/home/icon-audio-off-btn.png');
+const audioOnIcon = resolveUrl('images/home/icon-audio-on-btn.png');
 
 function getEngine() {
   if (!window[ENGINE_KEY]) {
@@ -58,7 +58,7 @@ function getEngine() {
 
 function getMusicAudio(engine) {
   if (!engine.music.audio) {
-    const audio = new Audio(resolveUrl('static/music/backgroundMusic.mp3'));
+    const audio = new Audio(resolveUrl('music/backgroundMusic.mp3'));
     audio.loop = true;
     audio.volume = 1;
     engine.music.audio = audio;
@@ -162,30 +162,30 @@ async function bootEngine(engine) {
   applyShims();
 
   // 与源工程 public/index.html 的引入顺序保持一致
-  await loadClassicScript('static/project/src/utils/jsUtils.js');
-  await loadClassicScript('static/project/src/utils/jsCache.js');
-  await loadClassicScript('static/project/src/main/jsMain.js');
-  await loadClassicScript('static/project/src/main/jsLoad.js');
+  await loadClassicScript('project/src/utils/jsUtils.js');
+  await loadClassicScript('project/src/utils/jsCache.js');
+  await loadClassicScript('project/src/main/jsMain.js');
+  await loadClassicScript('project/src/main/jsLoad.js');
 
   const [threeNs, appMod, tweenMod, fflateMod, orbitMod] = await Promise.all([
-    importModule('static/project/js/three.module.js'),
-    importModule('static/project/js/app.js'),
-    importModule('static/project/plugins/libs/tween.module.min.js'),
-    importModule('static/project/plugins/libs/fflate.module.js'),
-    importModule('static/project/plugins/controls/OrbitControls.js'),
+    importModule('project/js/three.module.js'),
+    importModule('project/js/app.js'),
+    importModule('project/plugins/libs/tween.module.min.js'),
+    importModule('project/plugins/libs/fflate.module.js'),
+    importModule('project/plugins/controls/OrbitControls.js'),
   ]);
   window.THREE = threeNs;
   window.TWEEN = tweenMod.TWEEN;
   window.unzipSync = fflateMod.unzipSync;
   window.OrbitControls = orbitMod.OrbitControls;
 
-  await loadClassicScript('static/project/src/utils/jsEditor.js');
-  await loadClassicScript('static/project/src/main/jsRun.js');
+  await loadClassicScript('project/src/utils/jsEditor.js');
+  await loadClassicScript('project/src/main/jsRun.js');
 
   // jsRun.js 通过 importScript 注入的依赖是异步执行的，等它们全部就绪
   await waitFor(() => ENGINE_CLASSES.every(classDefined), 30000, '引擎依赖脚本加载超时');
 
-  const res = await fetch(resolveUrl('static/project/app.json'));
+  const res = await fetch(resolveUrl('project/app.json'));
   if (!res.ok) throw new Error('app.json 加载失败');
   const appJson = await res.json();
 
