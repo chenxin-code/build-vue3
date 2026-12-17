@@ -83,8 +83,8 @@ const router = createRouter({
                     component: () => import('./page/demo/cf-samsara.vue'),
                 },
                 {
-                    path: 'main-square',
-                    component: () => import('./page/demo/main-square.vue'),
+                    path: '3d-metaverse-main-square',
+                    component: () => import('./page/demo/3d-metaverse-main-square.vue'),
                 },
             ],
         },
