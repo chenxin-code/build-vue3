@@ -1,19 +1,19 @@
 const scriptVersion = 162;//脚本版本
-importScript("project/src/utils/jsPool.js?v="+scriptVersion);
-importScript("project/src/utils/mapAnimation.js?v="+scriptVersion);
-importScript("project/src/utils/scene.manager.js?v="+scriptVersion);
-importScript("project/src/main/player/player.js?v="+scriptVersion);
-importScript("project/src/main/player/netPlayer.js?v="+scriptVersion);
-importScript("project/src/main/tools/jsRay.js?v="+scriptVersion);
-importScript("project/src/main/netManager.js?v="+scriptVersion);
-importScript("project/src/main/tools/rayNavigation.js?v="+scriptVersion);
-importScript("project/src/main/player/playerSelect.js?v="+scriptVersion);
-// importScript("project/src/trtc/rtcManager.js?v="+scriptVersion);
-importScript("project/src/main/tools/jsElement.js?v="+scriptVersion);
-importScript("project/plugins/utils/crypto-js.js?v="+scriptVersion);
-importScript("project/src/utils/boxPoint.js?v="+scriptVersion);
-// importScript("project/src/utils/cookies.js?v="+scriptVersion);
-importScript("source/caifu/scripts/baseSpace.js?v="+scriptVersion);
+importScript("3d-metaverse-main-square/project/src/utils/jsPool.js?v="+scriptVersion);
+importScript("3d-metaverse-main-square/project/src/utils/mapAnimation.js?v="+scriptVersion);
+importScript("3d-metaverse-main-square/project/src/utils/scene.manager.js?v="+scriptVersion);
+importScript("3d-metaverse-main-square/project/src/main/player/player.js?v="+scriptVersion);
+importScript("3d-metaverse-main-square/project/src/main/player/netPlayer.js?v="+scriptVersion);
+importScript("3d-metaverse-main-square/project/src/main/tools/jsRay.js?v="+scriptVersion);
+importScript("3d-metaverse-main-square/project/src/main/netManager.js?v="+scriptVersion);
+importScript("3d-metaverse-main-square/project/src/main/tools/rayNavigation.js?v="+scriptVersion);
+importScript("3d-metaverse-main-square/project/src/main/player/playerSelect.js?v="+scriptVersion);
+// importScript("3d-metaverse-main-square/project/src/trtc/rtcManager.js?v="+scriptVersion);
+importScript("3d-metaverse-main-square/project/src/main/tools/jsElement.js?v="+scriptVersion);
+importScript("3d-metaverse-main-square/project/plugins/utils/crypto-js.js?v="+scriptVersion);
+importScript("3d-metaverse-main-square/project/src/utils/boxPoint.js?v="+scriptVersion);
+// importScript("3d-metaverse-main-square/project/src/utils/cookies.js?v="+scriptVersion);
+importScript("3d-metaverse-main-square/source/caifu/scripts/baseSpace.js?v="+scriptVersion);
 
 class Run{
     constructor(){
@@ -93,7 +93,7 @@ class Run{
         };//编辑匹配的地址
         this.getProjectUrl = function(id){
             const temp = uselocal?"":editorMap[id]
-            return temp + "source/" + id;
+            return temp + "3d-metaverse-main-square/source/" + id;
         }
 
         this.getPreviewPath = function(id){
@@ -705,7 +705,7 @@ class Run{
                 scene.add(scope.currentPlayerParent);
             }
             console.log("初始化流程（jsRun.js）：13、读取project.json");
-            // scope.projectPath = "source/"+id;
+            // scope.projectPath = "3d-metaverse-main-square/source/"+id;
             scope.projectPath = scope.getProjectUrl(id);
             scope.getProjectData((text1)=>{
             // loader.load(scope.projectPath+"/project.json"+getRailurl(),(text1)=>{

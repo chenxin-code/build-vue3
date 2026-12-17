@@ -1506,7 +1506,7 @@ class CustomRun_caifu{
             sirList.push(m_run.projectPath+"/scripts/sceneEffect.js?v="+version);
             sirList.push(m_run.projectPath+"/scripts/Reflector.js?v="+version);
             sirList.push(m_run.projectPath+"/scripts/person.js?v="+version);
-            sirList.push("project/src/utils/boxPoint.js?v="+version);
+            sirList.push("3d-metaverse-main-square/project/src/utils/boxPoint.js?v="+version);
             loopScrit(callback);
         }
 

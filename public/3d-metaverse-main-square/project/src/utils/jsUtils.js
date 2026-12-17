@@ -395,7 +395,7 @@ function attachHash2UrlSync(url, complete) {
   let key = url.replace(urlhash, "").replace(urlsearch, "");
   if ($static_file_hash === null) {
     let xhr = new XMLHttpRequest();
-    xhr.open("GET", `static_file_hash.json?t=${Date.now()}`, false);
+    xhr.open("GET", `3d-metaverse-main-square/static_file_hash.json?t=${Date.now()}`, false);
     xhr.onload = function() {
       $static_file_hash = JSON.parse(xhr.responseText);
     }

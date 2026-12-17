@@ -1,5 +1,5 @@
 //多人网络连接控制器
-importScript("project/src/main/tools/jsConnect.js?v="+scriptVersion);
+importScript("3d-metaverse-main-square/project/src/main/tools/jsConnect.js?v="+scriptVersion);
 
 class NetManager{
     constructor(){
