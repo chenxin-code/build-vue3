@@ -1,0 +1,126 @@
+﻿{
+  "project": null,
+  "name": null,
+  "texture": [],
+  "audio": [],
+  "video": [],
+  "objects": [
+    {
+      "editor": 0,
+      "version": 5,
+      "id": "c1f056d7",
+      "name": "light",
+      "path": "scene/c1f056d7.json"
+    },
+    {
+      "editor": 1,
+      "version": 75,
+      "id": "f6044ebf",
+      "name": "cf",
+      "path": "scene/f6044ebf.res"
+    },
+    {
+      "editor": 1,
+      "version": 55,
+      "id": "926fc42b",
+      "name": "main",
+      "path": "scene/926fc42b.json"
+    },
+    {
+      "editor": 1,
+      "version": 20,
+      "id": "carlight",
+      "name": "carlight",
+      "path": "scene/carspace/carlight.json"
+    },
+    {
+      "editor": 1,
+      "version": 20,
+      "id": "carspace",
+      "name": "carspace",
+      "path": "scene/carspace/carspace.res"
+    },
+    {
+      "editor": 1,
+      "version": 20,
+      "id": "car",
+      "name": "car",
+      "path": "scene/carspace/car.res"
+    },
+    {
+      "editor": 1,
+      "version": 19,
+      "id": "creditlight",
+      "name": "creditlight",
+      "path": "scene/creditspace/creditlight.json"
+    },
+    {
+      "editor": 1,
+      "version": 19,
+      "id": "creditspace",
+      "name": "creditspace",
+      "path": "scene/creditspace/creditspace.res"
+    },
+    {
+      "editor": 1,
+      "version": 20,
+      "id": "creditanimate",
+      "name": "creditanimate",
+      "path": "scene/creditspace/creditanimate.res"
+    },
+    {
+      "editor": 1,
+      "version": 21,
+      "id": "creditregion",
+      "name": "creditregion",
+      "path": "scene/creditspace/creditregion.json"
+    },
+    {
+      "editor": 1,
+      "version": 19,
+      "id": "credittrigger",
+      "name": "credittrigger",
+      "path": "scene/creditspace/credittrigger.json"
+    },
+    {
+      "editor": 1,
+      "version": 7,
+      "id": "creditSceneServiceZone",
+      "name": "creditSceneServiceZone",
+      "path": "scene/creditspace/servicezonespace.res"
+    },
+    {
+      "editor": 1,
+      "version": 7,
+      "id": "creditSceneServiceZoneLight",
+      "name": "creditSceneServiceZoneLight",
+      "path": "scene/creditspace/servicezonelight.json"
+    },
+    {
+      "editor": 1,
+      "version": 7,
+      "id": "creditSceneServiceZoneRegion",
+      "name": "creditSceneServiceZoneRegion",
+      "path": "scene/creditspace/servicezoneregion.json"
+    },
+    {
+      "editor": 1,
+      "version": 7,
+      "id": "creditSceneServiceZoneTrigger",
+      "name": "creditSceneServiceZoneTrigger",
+      "path": "scene/creditspace/servicezonetrigger.json"
+    }
+  ],
+  "actions": [
+    {
+      "id": "hotspot1",
+      "name": "热点1",
+      "path": "actions/hotspot1.png",
+      "row": 1,
+      "line": 20,
+      "editor": 0,
+      "version": 1
+    }
+  ],
+  "url": null
+}

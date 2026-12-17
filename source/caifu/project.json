@@ -1,0 +1,547 @@
+{
+    "metadata": {
+        "type": "jsEditor",
+        "version": "0.001",
+        "fps": 60,
+        "process":false,
+        "id": 962,
+        "trtc":false,
+        "avoid":2,
+        "startScene":"scene",
+        "startRender":true,
+        "playerKeep":true,
+        "textureMax":2,
+	    "hotspotScale":0.8
+    },
+    "setting": {
+        "description": "",
+        "bgMusic": false,
+        "bgMusicPath": "",
+        "explain": false,
+        "explainTexture": false,
+        "explainList": [],
+        "style": 0,
+        "buttons": {
+            "music": true,
+            "share": true,
+            "likes": true,
+            "map": true
+        },
+        "sharePath": "",
+        "character": true,
+        "characterStyle": 0,
+        "friends": true,
+        "online": true
+    },
+    "scene": {
+        "camera": {
+            "matrix": [0.9999088242502799, 0, 0.013503450907930578, 0, 0.001369074897208509, 0.9948470679191591, -0.1013777944698824, 0, -0.013433868542545043, 0.10138703850913038, 0.9947563619918848, 0, -3.6532616957975135, 4.006064541411188, 72.241069901969, 1],
+            "fov": 65,
+            "near": 1,
+            "far": 1000
+        },
+        "customScript":"cfkj",
+        "st_objects": [
+            "c1f056d7",
+            "f6044ebf",
+            "926fc42b"
+        ],
+        "model": [],
+        "editor": [
+            {
+                "id": "zanqian",
+                "mapType": 0,
+                "resid": "1422",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "zhuanqian",
+                "mapType": 0,
+                "resid": "1432",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "jieqian",
+                "mapType": 0,
+                "resid": "1402",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "shengqian",
+                "mapType": 0,
+                "resid": "1412",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "huaqian",
+                "mapType": 0,
+                "resid": "1392",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "guanqian",
+                "mapType": 0,
+                "resid": "1382",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "zuo1",
+                "mapType": 0,
+                "resid": "1482",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "zuo2",
+                "mapType": 0,
+                "resid": "1472",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "zuo3",
+                "mapType": 0,
+                "resid": "1682",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "you1",
+                "mapType": 0,
+                "resid": "1462",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "you2",
+                "mapType": 0,
+                "resid": "1452",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "you3",
+                "mapType": 0,
+                "resid": "1442",
+                "name": "",
+                "onclick": false
+            }
+        ],
+        "hotspot": [],
+        "materials": [],
+        "texture": [],
+        "player": {
+            "name": "custom",
+            "type": 0,
+            "playerIndex": 1,
+            "moveSpeed": 12,
+            "matrix":[-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, -3.519367, 2.995545, 62.326383, 1],
+            "fixedData":[
+                {
+                    "type":"main",
+                    "path":"",
+                    "attributes":[
+                        {
+                            "key":"scale",
+                            "value":[1.893,1.893,1.893]
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"renderOrder",
+                            "value":5
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"scale",
+                            "value":[1.914387,0.373295,1.540456]
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"position",
+                            "value":[0,-0.039,0]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "carScene": {
+        "camera": {
+            "matrix": [0.9974768098883076, -1.3010426069826053e-18, -0.07099305413239497, 0, -0.007095073424631934, 0.9949934365776018, -0.0996882200944187, 0, 0.07063762290433138, 0.09994038869493245, 0.9924828789772301, 0, 2.6858658514304894, 3.5970820441820504, 30.82663728689173, 1],
+            "fov": 65,
+            "near": 1,
+            "far": 1000
+        },
+        "customScript":"car",
+        "st_objects": [
+            "carlight",
+            "carspace",
+            "car"
+        ],
+        "model": [],
+        "editor": [
+            {
+                "id": "wallplane1",
+                "mapType": 0,
+                "resid": "3712",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "wallplane2",
+                "mapType": 0,
+                "resid": "3702",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "wallplane3",
+                "mapType": 0,
+                "resid": "3692",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "wallplane4",
+                "mapType": 0,
+                "resid": "3682",
+                "name": "",
+                "onclick": false
+            }
+        ],
+        "hotspot": [],
+        "materials": [],
+        "texture": [],
+        "player": {
+            "name": false,
+            "type": 0,
+            "playerIndex": 1,
+            "moveSpeed": 12,
+            "matrix":[-1, 0, -1.2246467991473532e-16, 0, 0, 1, 0, 0, 1.2246467991473532e-16, 0, -1, 0, 2.2607009361766393, 2.995545, 24.852924104290043, 1],
+            "fixedData":[
+                {
+                    "type":"main",
+                    "path":"",
+                    "attributes":[
+                        {
+                            "key":"scale",
+                            "value":[1.5,1.5,1.5]
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"renderOrder",
+                            "value":52
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"scale",
+                            "value":[1.5315,0.298636,1.2323648]
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"position",
+                            "value":[0,-0.5,0]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "creditScene": {
+        "camera": {
+            "matrix": [0.9947824470771895, -8.673617379884035e-19, -0.10201903247491922, 0, -0.010421847379961295, 0.9947684100412454, -0.10162290886508529, 0, 0.10148531072902157, 0.10215591274621669, 0.9895781532159152, 0, 0.1377464160310924, 3.712551532910185, 22.98902472934055, 1],
+            "fov": 65,
+            "near": 1,
+            "far": 1000
+        },
+        "customScript":"creditSpace",
+        "st_objects": [
+            "creditlight",
+            "creditspace",
+            "creditanimate",
+            "creditregion",
+            "credittrigger"
+        ],
+        "model": [],
+        "editor": [
+            {
+                "id": "wallplane1",
+                "mapType": 0,
+                "resid": "3712",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "wallplane2",
+                "mapType": 0,
+                "resid": "3702",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "wallplane3",
+                "mapType": 0,
+                "resid": "3692",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "wallplane4",
+                "mapType": 0,
+                "resid": "3682",
+                "name": "",
+                "onclick": false
+            }
+        ],
+        "hotspot": [],
+        "materials": [],
+        "texture": [],
+        "player": {
+            "name": false,
+            "type": 0,
+            "playerIndex": 1,
+            "moveSpeed": 9,
+            "matrix":[-0.9893197060873582, 0, 0.14576185765564048, 0, 0, 1, 0, 0, -0.14576185765564048, 0, -0.9893197060873582, 0, -0.5745533308068449, 2.995545, 16.043425775673676, 1],
+            "fixedData":[
+                {
+                    "type":"main",
+                    "path":"",
+                    "attributes":[
+                        {
+                            "key":"scale",
+                            "value":[1.5,1.5,1.5]
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"renderOrder",
+                            "value":52
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"scale",
+                            "value":[1.5315,0.298636,1.2323648]
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"position",
+                            "value":[0,-0.5,0]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "creditSceneServiceZone": {
+        "camera": {
+            "matrix": [0.9370807077367417, -6.938893903907228e-18, 0.3491128000913278, 0, 0.11305812946519582, 0.9461104599724757, -0.3034680823702907, 0, -0.3302992718766851, 0.32384412555374614, 0.8865818594281417, 0, -10.98651644779079, 4.1214268320329905, -29.647655851332196, 1],
+            "fov": 65,
+            "near": 1,
+            "far": 1000
+        },
+        "customScript":"creditSceneServiceZone",
+        "st_objects": [
+            "creditSceneServiceZone",
+            "creditlight"
+        ],
+        "model": [],
+        "editor": [
+            {
+                "id": "wallplane1",
+                "mapType": 0,
+                "resid": "3712",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "wallplane2",
+                "mapType": 0,
+                "resid": "3702",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "wallplane3",
+                "mapType": 0,
+                "resid": "3692",
+                "name": "",
+                "onclick": false
+            },
+            {
+                "id": "wallplane4",
+                "mapType": 0,
+                "resid": "3682",
+                "name": "",
+                "onclick": false
+            }
+        ],
+        "hotspot": [],
+        "materials": [],
+        "texture": [],
+        "player": {
+            "name": false,
+            "type": 0,
+            "playerIndex": 1,
+            "moveSpeed": 12,
+            "matrix": [-1, 0, 0, 0, 0, 1, 0, 0, 0, 0, -1, 0, -10.040163223005212, 3.1935684967591795, -32.18783584306847, 1],
+            "fixedData":[
+                {
+                    "type":"main",
+                    "path":"",
+                    "attributes":[
+                        {
+                            "key":"scale",
+                            "value":[1.2,1.2,1.2]
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"renderOrder",
+                            "value":52
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"scale",
+                            "value":[1.5315,0.298636,1.2323648]
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"position",
+                            "value":[0,-1.2,0]
+                        }
+                    ]
+                }
+            ]
+        }
+    },
+    "person": {
+        "camera": {
+            "matrix": [-0.9999713699381476, 0, 0.007566987777513918, 0, 0.0005708333351102486, 0.9971505552050132, 0.07543516771796543, 0, -0.007545426063577551, 0.07543732749331758, -0.9971220067229414, 0, -0.02947663694771769, 0.2947002191911081, -3.89531394742952, 1],
+            "fov": 80,
+            "near": 1,
+            "far": 1000
+        },
+        "customScript":"person",
+        "st_objects": [
+            "c1f056d7"
+        ],
+        "model": [],
+        "editor": [],
+        "hotspot": [],
+        "materials": [],
+        "texture": [],
+        "player": {
+            "name": false,
+            "type": 0,
+            "playerIndex": 1,
+            "moveSpeed": 12,
+            "matrix":[1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1],
+            "fixedData":[
+                {
+                    "type":"main",
+                    "path":"",
+                    "attributes":[
+                        {
+                            "key":"scale",
+                            "value":[1.893,1.893,1.893]
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"renderOrder",
+                            "value":5
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"scale",
+                            "value":[1.914387,0.373295,1.540456]
+                        }
+                    ]
+                },
+                {
+                    "type":"user",
+                    "path":"name",
+                    "attributes":[
+                        {
+                            "key":"position",
+                            "value":[0,-0.039,0]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}
